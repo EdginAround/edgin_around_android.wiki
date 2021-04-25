@@ -27,7 +27,7 @@ Using `sdkmanager` accept all licenses:
 $ANDROID_SDK_ROOT/cmdline-tools/tools/bin/sdkmanager --licenses
 ```
 
-You will frequently use `adb` tool. You may consider adding `$ANDROID_SDK_ROOT/platform0tools` to your `$PATH`.
+You will frequently use `adb` tool. You may consider adding `$ANDROID_SDK_ROOT/platform-tools` to your `$PATH`.
 
 # Install `gradle`
 
